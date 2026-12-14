@@ -1,0 +1,4 @@
+# Optional: only needed to train the EfficientNet-B0 classifier.
+# Install with: pip install -r requirements-training.txt
+-r requirements.txt
+tensorflow>=2.15
